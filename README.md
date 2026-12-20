@@ -34,4 +34,3 @@
 | [Verelay](https://github.com/hoobnn/verelay) | 开源免费的 macOS 实时语音翻译与双语字幕工具，适用于 iPhone 来电、会议与任意 App 音频（Apple Silicon，macOS 27+） · [官网](https://hoobnn.github.io/verelay/) |
 | [Novel Harness](https://github.com/hoobnn/novel-harness) | 多智能体长篇小说写作插件，七个子智能体分工协作，由纯 Python 事实层校验时间线与伏笔，支持 Claude Code、Codex、Cursor 等 |
 | [Mihomo Traffic](https://github.com/hoobnn/luci-app-mihomo-traffic) | OpenWrt / ImmortalWrt 的 OpenClash 流量统计 LuCI 插件，按设备、节点与域名统计，全锥形 NAT 下可用 |
-
